@@ -1,10 +1,10 @@
 # 👋 Hello, I'm Thomas
   
   
-✨ **Lead Fullstack Developer | Next.js & TypeScript Specialist**
+✨ **Product oriented fullstack developer | Next.js, TypeScript and PostgreSQL**
   
   
-I craft modern, scalable web applications with a focus on clean code, developer experience, and UI/UX. Always learning, always building.
+I build products end to end and present them to users, clients and partners. For the past year I have coded with AI assistance every day, with architecture, code review and tests on my side.
   
   
 ---
@@ -26,11 +26,11 @@ I craft modern, scalable web applications with a focus on clean code, developer 
 ## 🧑‍💻 Currently
   
   
-- Lead Developer building web apps with Next.js, TypeScript & Supabase
+- Fullstack engineer at StrideMatch, a sport tech start up for running and trail shoe recommendation. I also run product demos on my own at running and sport tech events.
   
-- Passionate about performance, accessibility & modern UI
+- Based in Paris, open to remote roles in sport tech and running.
   
-- Open to collaboration and new challenges
+
   
   
 ---
